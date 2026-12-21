@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="CropConnect — Connecting farmers with buyers to reduce agricultural waste and bring fresh surplus produce directly to market." />
+  <title>CropConnect | Connecting Farmers &amp; Reducing Waste</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23174D35' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z'/%3E%3Cpath d='M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <!-- =======================================================================
+       1. Sticky Responsive Navbar
+       ======================================================================= -->
+  <header id="site-header" class="site-header">
+    <nav class="container navbar" aria-label="Main navigation">
+      <a href="#home" class="brand-logo">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </span>
+        <span>CropConnect</span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="nav-menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <div id="nav-menu" class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#explore-crops" class="nav-link">Explore Crops</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="login.html" class="btn btn--outline">Login</a>
+          <a href="register.html" class="btn btn--primary">Get Started</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         2. Hero Section
+         ===================================================================== -->
+    <section id="home" class="hero">
+      <div class="hero__backdrop" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="badge badge--light">Farm-to-Buyer Surplus Marketplace</span>
+          <h1 class="hero__title">
+            Connecting Farmers. <span>Reducing Waste.</span> Growing Together.
+          </h1>
+          <p class="hero__description">
+            CropConnect helps local growers turn surplus harvests into reliable income while giving grocers,
+            wholesalers, and kitchens direct access to fresh, traceable farm produce.
+          </p>
+          <div class="hero__actions">
+            <a href="#explore-crops" class="btn btn--sage btn--lg">Explore Crops</a>
+            <a href="register.html" class="btn btn--outline-light btn--lg">Join as a Farmer</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__frame">
+            <img src="assets/images/hero-harvest.jpg"
+              alt="Woven bamboo baskets and crates of freshly harvested produce in a sunlit Indian farm with farmers harvesting in the field" />
+            <div class="hero__floating-card">
+              <div>
+                <div class="hero__floating-label">Today's Harvest Window</div>
+                <div class="hero__floating-title">Fresh Surplus Lots Available</div>
+              </div>
+              <span class="hero__floating-pill">Direct Farm Rates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. Statistics Section (Illustrative Figures)
+         ===================================================================== -->
+    <section class="stats-section" aria-label="Platform highlights">
+      <div class="container">
+        <div class="stats-grid">
+          <article class="card card--interactive stat-card reveal">
+            <div class="stat-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <div>
+              <div class="stat-card__value">1,250+</div>
+              <div class="stat-card__label">Farmers</div>
+              <p class="stat-card__meta">Regional growers listing surplus produce (Illustrative)</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive stat-card reveal">
+            <div class="stat-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                <path d="m3.3 7 8.7 5 8.7-5" />
+                <path d="M12 22V12" />
+              </svg>
+            </div>
+            <div>
+              <div class="stat-card__value">3,400+</div>
+              <div class="stat-card__label">Crop Listings</div>
+              <p class="stat-card__meta">Seasonal vegetable &amp; spice lots shared (Illustrative)</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive stat-card reveal">
+            <div class="stat-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="8" cy="21" r="1" />
+                <circle cx="19" cy="21" r="1" />
+                <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+              </svg>
+            </div>
+            <div>
+              <div class="stat-card__value">890+</div>
+              <div class="stat-card__label">Buyers</div>
+              <p class="stat-card__meta">Local grocers, markets &amp; kitchens (Illustrative)</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="stats-disclaimer">* Sample figures shown above are illustrative demonstration metrics.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. How It Works Section
+         ===================================================================== -->
+    <section id="how-it-works" class="section section--surface">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="badge">Simple 3-Step Process</span>
+          <h2 class="section-title">How CropConnect Works</h2>
+          <p class="section-subtitle">
+            Designed to move fresh surplus harvests from the field to local buyers before quality is lost.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="card card--interactive step-card reveal">
+            <div class="step-card__top">
+              <div class="step-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14" />
+                  <path d="M5 12h14" />
+                </svg>
+              </div>
+              <span class="step-card__number">01</span>
+            </div>
+            <h3 class="step-card__title">Farmers List Surplus Crops</h3>
+            <p class="step-card__desc">
+              Growers publish available harvest quantities, transparent per-kilogram pricing, and farm pickup locations
+              in just a couple of minutes.
+            </p>
+          </article>
+
+          <article class="card card--interactive step-card reveal">
+            <div class="step-card__top">
+              <div class="step-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+              </div>
+              <span class="step-card__number">02</span>
+            </div>
+            <h3 class="step-card__title">Buyers Discover Fresh Lots</h3>
+            <p class="step-card__desc">
+              Retailers, restaurants, and bulk buyers browse nearby produce listings filtered by crop type, quantity,
+              and harvest region.
+            </p>
+          </article>
+
+          <article class="card card--interactive step-card reveal">
+            <div class="step-card__top">
+              <div class="step-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+              </div>
+              <span class="step-card__number">03</span>
+            </div>
+            <h3 class="step-card__title">Direct Purchase &amp; Less Waste</h3>
+            <p class="step-card__desc">
+              Buyers reserve lots directly from the farm, cutting out middleman delays so farmers earn fairly and
+              surplus produce reaches plates fresh.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. Featured Crops Section
+         ===================================================================== -->
+    <section id="explore-crops" class="section">
+      <div class="container">
+        <div class="crops-toolbar reveal">
+          <div class="section-header">
+            <span class="badge">Fresh Surplus Listings</span>
+            <h2 class="section-title">Featured Crops</h2>
+            <p class="section-subtitle">
+              Sample harvest listings ready for direct farm-to-buyer sourcing.
+            </p>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filter crops by category">
+            <button type="button" class="filter-pill is-active" data-filter="all">All Crops</button>
+            <button type="button" class="filter-pill" data-filter="vegetables">Vegetables</button>
+            <button type="button" class="filter-pill" data-filter="roots">Roots &amp; Bulbs</button>
+            <button type="button" class="filter-pill" data-filter="spices">Fresh Spices</button>
+          </div>
+        </div>
+
+        <div class="crops-grid">
+          <!-- Card 1: Tomatoes -->
+          <article class="card card--interactive crop-card reveal" data-category="vegetables">
+            <div class="crop-card__media">
+              <img src="assets/images/crop-tomatoes.jpg" alt="Fresh ripe red vine tomatoes in a woven harvest basket"
+                loading="lazy" />
+              <span class="crop-card__tag">Harvested Today</span>
+            </div>
+            <div class="crop-card__body">
+              <div class="crop-card__header">
+                <h3 class="crop-card__title">Tomatoes</h3>
+                <div class="crop-card__price">₹28 <small>/ kg</small></div>
+              </div>
+              <div class="crop-card__details">
+                <div class="crop-card__detail">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path
+                      d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                  </svg>
+                  <span>320 kg available</span>
+                </div>
+                <div class="crop-card__detail">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Kolar, Karnataka</span>
+                </div>
+              </div>
+              <div class="crop-card__footer">
+                <button type="button" class="btn btn--outline btn--full js-view-crop" data-name="Vine-Ripened Tomatoes"
+                  data-price="₹28 / kg" data-quantity="320 kg available" data-location="Kolar, Karnataka"
+                  data-farmer="Green Valley Growers"
+                  data-desc="Firm, naturally ripened Roma and heirloom tomatoes sorted into 20 kg crates for immediate regional dispatch.">
+                  View Lot Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Onions -->
+          <article class="card card--interactive crop-card reveal" data-category="roots">
+            <div class="crop-card__media">
+              <img src="assets/images/crop-onions.jpg"
+                alt="Freshly harvested red and golden onions in a wooden farm crate" loading="lazy" />
+              <span class="crop-card__tag">Cured &amp; Sorted</span>
+            </div>
+            <div class="crop-card__body">
+              <div class="crop-card__header">
+                <h3 class="crop-card__title">Onions</h3>
+                <div class="crop-card__price">₹32 <small>/ kg</small></div>
+              </div>
+              <div class="crop-card__details">
+                <div class="crop-card__detail">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path
+                      d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                  </svg>
+                  <span>450 kg available</span>
+                </div>
+                <div class="crop-card__detail">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Nashik, Maharashtra</span>
+                </div>
+              </div>
+              <div class="crop-card__footer">
+                <button type="button" class="btn btn--outline btn--full js-view-crop" data-name="Nashik Red Onions"
+                  data-price="₹32 / kg" data-quantity="450 kg available" data-location="Nashik, Maharashtra"
+                  data-farmer="Sahyadri Farm Collective"
+                  data-desc="Sun-cured medium-to-large red onions packed in breathable mesh sacks with crisp outer skins and long shelf life.">
+                  View Lot Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Potatoes -->
+          <article class="card card--interactive crop-card reveal" data-category="roots">
+            <div class="crop-card__media">
+              <img src="assets/images/crop-potatoes.jpg"
+                alt="Freshly harvested golden potatoes in a woven wicker basket on burlap" loading="lazy" />
+              <span class="crop-card__tag">Grade-A Surplus</span>
+            </div>
+            <div class="crop-card__body">
+              <div class="crop-card__header">
+                <h3 class="crop-card__title">Potatoes</h3>
+                <div class="crop-card__price">₹24 <small>/ kg</small></div>
+              </div>
+              <div class="crop-card__details">
+                <div class="crop-card__detail">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path
+                      d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                  </svg>
+                  <span>800 kg available</span>
+                </div>
+                <div class="crop-card__detail">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Agra, Uttar Pradesh</span>
+                </div>
+              </div>
+              <div class="crop-card__footer">
+                <button type="button" class="btn btn--outline btn--full js-view-crop" data-name="Golden Table Potatoes"
+                  data-price="₹24 / kg" data-quantity="800 kg available" data-location="Agra, Uttar Pradesh"
+                  data-farmer="Yamuna Basin Farms"
+                  data-desc="Uniform, clean-skinned golden potatoes ideal for retail grocers and commercial kitchens. Bulk 50 kg burlap bags.">
+                  View Lot Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Green Chillies -->
+          <article class="card card--interactive crop-card reveal" data-category="spices">
+            <div class="crop-card__media">
+              <img src="assets/images/crop-chillies.jpg"
+                alt="Fresh glossy green chillies harvested in a woven bamboo basket" loading="lazy" />
+              <span class="crop-card__tag">Morning Picked</span>
+            </div>
+            <div class="crop-card__body">
+              <div class="crop-card__header">
+                <h3 class="crop-card__title">Green Chillies</h3>
+                <div class="crop-card__price">₹48 <small>/ kg</small></div>
+              </div>
+              <div class="crop-card__details">
+                <div class="crop-card__detail">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path
+                      d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                  </svg>
+                  <span>180 kg available</span>
+                </div>
+                <div class="crop-card__detail">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Guntur, Andhra Pradesh</span>
+                </div>
+              </div>
+              <div class="crop-card__footer">
+                <button type="button" class="btn btn--outline btn--full js-view-crop" data-name="Guntur Green Chillies"
+                  data-price="₹48 / kg" data-quantity="180 kg available" data-location="Guntur, Andhra Pradesh"
+                  data-farmer="Krishna Delta Produce"
+                  data-desc="Crisp, aromatic green chillies picked at dawn and pre-cooled in ventilated crates to retain peak freshness.">
+                  View Lot Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. About Section
+         ===================================================================== -->
+    <section id="about" class="section section--surface">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-media__frame">
+            <img src="assets/images/about-farmers.jpg"
+              alt="An Indian farmer and a local buyer smiling while inspecting freshly harvested tomatoes, red onions, and green chillies in bamboo baskets"
+              loading="lazy" />
+          </div>
+          <div class="about-media__badge">
+            <strong>Zero Middleman Friction</strong>
+            <span>Built to keep fresh food out of landfills</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="badge">Our Mission</span>
+          <h2 class="section-title">Reducing Agricultural Waste From Soil to Shelf</h2>
+          <p>
+            Every harvest season, tonnes of perfectly nutritious vegetables go unsold due to fragmented distribution and
+            sudden local oversupply. CropConnect gives farmers a direct digital storefront to move surplus produce
+            quickly.
+          </p>
+          <p>
+            By connecting growers straight to neighborhood grocers, wholesale buyers, and food businesses, we protect
+            farmer livelihoods while delivering fresher, more affordable produce to local communities.
+          </p>
+
+          <div class="about-highlights">
+            <div class="about-highlight">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+              <div>
+                <h3>Fair Farm Pricing</h3>
+                <p>Transparent per-kg rates set directly by growers.</p>
+              </div>
+            </div>
+
+            <div class="about-highlight">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+              <div>
+                <h3>Fresher Supply Chains</h3>
+                <p>Shorter farm-to-buyer routes cut spoilage.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="register.html" class="btn btn--primary">Start Trading on CropConnect</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. CTA Section
+         ===================================================================== -->
+    <section class="cta-section" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner__content">
+            <span class="badge badge--light">Join the Network</span>
+            <h2 id="cta-heading" class="cta-banner__title">Your Harvest Deserves a Market.</h2>
+            <p class="cta-banner__text">
+              Whether you grow fresh produce or source it for your community, CropConnect helps every kilogram find its
+              buyer on time.
+            </p>
+          </div>
+          <div class="cta-banner__actions">
+            <a href="register.html" class="btn btn--sage btn--lg">Get Started</a>
+            <a href="login.html" class="btn btn--outline-light btn--lg">Login</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       8. Footer
+       ======================================================================= -->
+  <footer id="site-footer" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </span>
+            <span>CropConnect</span>
+          </a>
+          <p>
+            A modern agricultural marketplace connecting farmers and local buyers to reduce post-harvest food waste and
+            strengthen rural livelihoods.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#explore-crops">Explore Crops</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Account</h3>
+          <ul class="footer-links">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Get Started</a></li>
+            <li><a href="register.html">Join as a Farmer</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li>hello@cropconnect.example</li>
+            <li>+91 800 555 0199</li>
+            <li>AgriTech Hub, Bengaluru, India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 CropConnect. Static demonstration showcase.</span>
+        <span>Built with HTML5, CSS3 &amp; Vanilla JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Static Lot Detail Modal -->
+  <div id="crop-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modal-crop-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="badge">Sample Listing Preview</span>
+          <h3 id="modal-crop-title" style="margin-top: 8px;">Crop Name</h3>
+        </div>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Close lot preview">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <p id="modal-crop-desc" style="font-size: 0.9rem; color: var(--color-text-secondary);"></p>
+
+      <div class="modal-meta">
+        <div>
+          <span>Price</span>
+          <strong id="modal-crop-price">-</strong>
+        </div>
+        <div>
+          <span>Available Quantity</span>
+          <strong id="modal-crop-quantity">-</strong>
+        </div>
+        <div>
+          <span>Farm Location</span>
+          <strong id="modal-crop-location">-</strong>
+        </div>
+        <div>
+          <span>Listed By</span>
+          <strong id="modal-crop-farmer">-</strong>
+        </div>
+      </div>
+
+      <a href="register.html" class="btn btn--primary btn--full">Create Buyer Account to Inquire</a>
+    </div>
+  </div>
+</body>
+
+</html>

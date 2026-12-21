@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sign in to your CropConnect agricultural marketplace account as a farmer or buyer." />
+  <title>Login | CropConnect</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23174D35' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z'/%3E%3Cpath d='M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Scripts -->
+  <script src="js/auth.js" defer></script>
+</head>
+<body>
+  <main class="auth-split-page">
+    <!-- Left Visual Agricultural Showcase -->
+    <aside class="auth-visual" aria-label="CropConnect agricultural showcase">
+      <div class="auth-visual__bg" aria-hidden="true"></div>
+
+      <div class="auth-visual__top">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo__mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+          </span>
+          <span>CropConnect</span>
+        </a>
+      </div>
+
+      <div class="auth-visual__content">
+        <span class="badge badge--light">Fresh Harvest Network</span>
+        <h2 class="auth-visual__heading">
+          Every Harvest Deserves a <span>Direct Market.</span>
+        </h2>
+        <p class="auth-visual__text">
+          Connect directly with regional buyers and growers to move fresh surplus crops before quality is lost.
+        </p>
+
+        <div class="auth-visual__quote">
+          <div class="auth-visual__quote-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+          <div>
+            <strong>Transparent Farm-Gate Pricing</strong>
+            <span>Built for local growers, grocers, and community kitchens.</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Login Form Panel -->
+    <section class="auth-panel" aria-labelledby="login-title">
+      <div class="auth-panel__inner">
+        <a href="index.html" class="auth-back-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+          <span>Back to Homepage</span>
+        </a>
+
+        <div class="auth-card">
+          <a href="index.html" class="brand-logo auth-panel__mobile-logo">
+            <span class="brand-logo__mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </span>
+            <span>CropConnect</span>
+          </a>
+
+          <div class="auth-header">
+            <h1 id="login-title" class="auth-title">Welcome Back</h1>
+            <p class="auth-subtitle">Sign in to manage crop listings or source fresh local produce.</p>
+          </div>
+
+          <form id="login-form" class="auth-form" novalidate>
+            <div id="auth-alert" class="auth-alert" role="status" aria-live="polite"></div>
+
+            <!-- Role Selector -->
+            <div class="form-group">
+              <span class="form-label" id="role-label">Sign in as</span>
+              <div class="role-selector" role="radiogroup" aria-labelledby="role-label">
+                <div class="role-option">
+                  <input type="radio" id="role-farmer" name="role" value="farmer" checked />
+                  <label for="role-farmer" class="role-option__label">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                      <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                    </svg>
+                    <span>Farmer</span>
+                  </label>
+                </div>
+
+                <div class="role-option">
+                  <input type="radio" id="role-buyer" name="role" value="buyer" />
+                  <label for="role-buyer" class="role-option__label">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="8" cy="21" r="1" />
+                      <circle cx="19" cy="21" r="1" />
+                      <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                    </svg>
+                    <span>Buyer</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Email Field -->
+            <div class="form-group">
+              <label for="login-email" class="form-label">Email Address</label>
+              <input
+                type="email"
+                id="login-email"
+                name="email"
+                class="form-control"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <span id="email-error" class="field-error" role="alert"></span>
+            </div>
+
+            <!-- Password Field with Show/Hide -->
+            <div class="form-group">
+              <label for="login-password" class="form-label">Password</label>
+              <div class="password-field">
+                <input
+                  type="password"
+                  id="login-password"
+                  name="password"
+                  class="form-control"
+                  placeholder="Enter your password"
+                  autocomplete="current-password"
+                  required
+                />
+                <button
+                  type="button"
+                  id="toggle-password"
+                  class="password-toggle"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  <svg id="icon-eye-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                  <svg id="icon-eye-closed" style="display: none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
+                    <path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" />
+                    <path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" />
+                    <line x1="2" y1="2" x2="22" y2="22" />
+                  </svg>
+                </button>
+              </div>
+              <span id="password-error" class="field-error" role="alert"></span>
+            </div>
+
+            <!-- Remember Me & Forgot Password -->
+            <div class="auth-options">
+              <label class="checkbox-label">
+                <input type="checkbox" id="remember-me" name="remember" />
+                <span>Remember me</span>
+              </label>
+
+              <a href="#forgot-password" id="forgot-password-link" class="forgot-link">Forgot password?</a>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn--primary btn--lg btn--full">Sign In</button>
+          </form>
+
+          <div class="auth-footer">
+            Don't have an account? <a href="register.html">Create an account</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
